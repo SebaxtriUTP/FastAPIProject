@@ -1,0 +1,5 @@
+strawberry-graphql
+pymongo
+pydantic
+motor
+fastapi~=0.116.1

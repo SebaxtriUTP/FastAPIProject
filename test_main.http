@@ -1,0 +1,27 @@
+# Test your FastAPI endpoints
+
+GET http://127.0.0.1:8000/
+Accept: application/json
+
+###
+
+GET http://127.0.0.1:8000/hello/User
+Accept: application/json
+
+###
+
+### Test GraphQL Query - Get Users
+POST http://localhost:8000/graphql
+Content-Type: application/json
+
+{
+  "query": "query { users { id name email age } }"
+}
+
+### Test GraphQL Mutation - Create User
+POST http://localhost:8000/graphql
+Content-Type: application/json
+
+{
+  "query": "mutation { create_user(input: { name: \"Juan\", email: \"juan@example.com\", age: 25 }) { id name email age } }"
+}
